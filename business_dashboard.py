@@ -7,7 +7,7 @@ import numpy as np
 # Title and Description
 # -------------------------------
 st.title("📊 Business Sales Dashboard")
-st.write("Analyze monthly sales data interactively!")
+st.subheader("Analyze monthly sales data interactively!")
 
 # -------------------------------
 # Sample Data
@@ -20,25 +20,24 @@ expenses = np.random.randint(3000, 15000, size=12)
 data = pd.DataFrame({
     "Month": months,
     "Sales": sales,
-    "Expenses": expenses
-})
+    "Expenses": expenses})
 
 # -------------------------------
 # Sidebar Filters
 # -------------------------------
-st.sidebar.header("Filters")
+st.sidebar.header("Options")
 selected_months = st.sidebar.multiselect("Select Months", months,
                                          default=months) # months selected will be store at selected_months
-show_expenses = st.sidebar.checkbox("Show Expenses", value=True) # show the checkbox (Default True)
+show_expenses = st.sidebar.checkbox("Show Expenses", value=True) # show the checkbox (Default True) # tick box
 
 # Filter data
-filtered_data = data[data["Month"].isin(selected_months)]
+Month Sales and Expense = data[data["Month"].isin(selected_months)]
 
 # -------------------------------
 # Display Data Table
 # -------------------------------
-st.subheader("Filtered Data")
-st.dataframe(filtered_data)
+st.subheader("Month Sales and Expense")
+st.dataframe(Month Sales and Expense)
 
 # -------------------------------
 # Interactive Chart
