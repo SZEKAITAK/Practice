@@ -44,10 +44,10 @@ st.dataframe(Month_summary)
 # -------------------------------
 st.subheader("Sales Chart")
 fig, ax = plt.subplots()
-ax.plot(filtered_data["Month"], filtered_data["Sales"],
+ax.plot(Month_summary["Month"], Month_summary["Sales"],
         marker='o', label="Sales")
 if show_expenses:
-    ax.plot(filtered_data["Month"], filtered_data["Expenses"],
+    ax.plot(Month_summary["Month"], Month_summary["Expenses"],
             marker='o', label="Expenses")
 ax.set_title("Monthly Performance")
 ax.set_xlabel("Month")
