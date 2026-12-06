@@ -60,7 +60,7 @@ st.pyplot(fig) # fig is the figure we set at line 47
 # -------------------------------
 st.subheader("Key Metrics")
 col1, col2, col3,col4 = st.columns(4) # create 4 column
-col1.metric("Total Sales", f"${filtered_data['Sales'].sum():,.0f}") # "Sales" is a data column 
-col2.metric("Total Expenses", f"${filtered_data['Expenses'].sum():,.0f}")
+col1.metric("Total Sales", f"${Month_summary['Sales'].sum():,.0f}") # "Sales" is a data column 
+col2.metric("Total Expenses", f"${Month_summary['Expenses'].sum():,.0f}")
 col3.write("Empty")
-col4.metric("Profit", f"${(filtered_data['Sales'].sum() - filtered_data['Expenses'].sum()):,.0f}")
+col4.metric("Profit", f"${(Month_summary['Sales'].sum() - Month_summary['Expenses'].sum()):,.0f}")
