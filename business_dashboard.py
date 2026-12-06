@@ -31,13 +31,13 @@ selected_months = st.sidebar.multiselect("Select Months", months,
 show_expenses = st.sidebar.checkbox("Show Expenses", value=True) # show the checkbox (Default True) # tick box
 
 # Filter data
-Month Sales and Expense = data[data["Month"].isin(selected_months)]
+Month_summary = data[data["Month"].isin(selected_months)]
 
 # -------------------------------
 # Display Data Table
 # -------------------------------
-st.subheader("Month Sales and Expense")
-st.dataframe(Month Sales and Expense)
+st.subheader("Month summary")
+st.dataframe(Month_summary)
 
 # -------------------------------
 # Interactive Chart
