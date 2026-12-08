@@ -15,12 +15,9 @@ st.subheader("Analyze monthly sales data interactively!")
 months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
           "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
 sales = np.random.randint(5000, 20000, size=12) # generate 12 random number from 5000 to 200000
-expenses = np.random.randint(3000, 15000, size=12)
+expenses = np.random.randint(3000, 15000, size=12) # generate 12 random number from 3000 to 150000
 
-data = pd.DataFrame({
-    "Month": months,
-    "Sales": sales,
-    "Expenses": expenses})
+data = pd.DataFrame({"Month": months,"Sales": sales,"Expenses": expenses}) # dataframe give a table
 
 # -------------------------------
 # Sidebar Filters
