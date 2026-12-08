@@ -64,8 +64,7 @@ placeholder.write("Data loading complete. Displaying business insights.")
 business_insights = [
     "Revenue increased by 15% in Q1 2024.",
     "Customer satisfaction improved by 10%.",
-    "Market trends show a growing demand for eco-friendly products."
-]
+    "Market trends show a growing demand for eco-friendly products."]
 for insight in business_insights:
     placeholder.write(insight)
     time.sleep(2)
